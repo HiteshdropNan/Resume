@@ -1,0 +1,29 @@
+[project]
+name = "quant-finance-portfolio"
+version = "0.1.0"
+description = "Quantitative Finance Research Modules & Pure C++20/nanobind Execution, Optimal Hedging (DH) and Credit Copula (CR) Engine"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "scipy>=1.12.0",
+    "statsmodels>=0.14.0",
+    "scikit-learn>=1.4.0",
+    "arch>=6.3.0",
+    "yfinance>=0.2.38",
+    "deap>=1.4.1",
+    "alpaca-py>=0.28.0",
+    "alpaca-trade-api>=3.1.1",
+    "torch>=2.2.0",
+    "matplotlib>=3.8.0",
+    "seaborn>=0.13.0",
+    "plotly>=5.20.0",
+    "openpyxl>=3.1.0",
+    "xlrd>=2.0.1",
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "11_cpp_quant_engine/python/tests"]
+pythonpath = ["."]

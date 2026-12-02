@@ -1,0 +1,5 @@
+# Mark generated notebooks, Plotly HTML artifacts, and lockfiles so GitHub Linguist
+# reflects the actual Python quantitative research and C++20 core codebase.
+*.ipynb linguist-generated=true
+*.html linguist-generated=true
+uv.lock linguist-generated=true

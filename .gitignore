@@ -1,0 +1,48 @@
+# Environments and Secrets
+.env
+.env.*
+!.env.example
+
+# Databases, Resumes and Local Spreadsheets
+*.pdf
+*.db
+*.sqlite
+*.xlsx
+!09_vecm_cointegration_trading/data/prices_coint_auto.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Virtual Environment
+.venv/
+venv/
+
+# Temporary execution caches
+.tmp_*
+.tmp_mpl/
+.tmp_ipython/
+debug.log
+
+# Large binaries & Coursework archives
+CQF/
+zip/
+*.zip
+
+# C++ / CMake / nanobind Build Artifacts
+11_cpp_quant_engine/build*/
+*.pyd
+*.so
+*.dll
+*.exe
+*.egg-info/
+
+# IDE & OS metadata
+.vscode/
+.DS_Store
+Thumbs.db
