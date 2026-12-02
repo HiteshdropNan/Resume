@@ -1,0 +1,15 @@
+[build-system]
+requires = ["scikit-build-core>=0.10", "nanobind>=2.0"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "quant_cpp"
+version = "0.1.0"
+description = "C++20 Zero-Allocation LOB, Pre-Trade Risk Gate, and Parallel Monte Carlo Pricing Engine with nanobind"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26"]
+
+[tool.scikit-build]
+wheel.packages = ["python/quant_cpp"]
+cmake.build-type = "Release"
+cmake.args = ["-DQUANT_CPP_BUILD_TESTS=OFF", "-DQUANT_CPP_BUILD_BENCHMARKS=OFF"]
